@@ -16,7 +16,12 @@ A premium gym landing page concept focused on lead generation and membership con
 
 ## Live Demo
 
-Coming Soon
+https://demo-gym-landing-page.vercel.app/
+
+## Homepage
+
+![Homepage](homepage1.png)
+
 
 ## Created By
 
