@@ -1,0 +1,6 @@
+{
+  "name": "Elite Gym Landing Page",
+  "description": "A premium luxury fitness club landing page with an elegant black, white, and gold theme. Designed to maximize free trial bookings and memberships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

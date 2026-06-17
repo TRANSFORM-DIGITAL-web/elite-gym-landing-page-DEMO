@@ -1,23 +1,20 @@
-# Elite Gym Landing Page
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-A premium gym landing page concept focused on lead generation and membership conversion.
+# Run and deploy your AI Studio app
 
-## Features
+This contains everything you need to run your app locally.
 
-- Modern Hero Section
-- Membership Plans
-- Trainer Profiles
-- Gallery Showcase
-- FAQ Section
-- Free Trial Registration
-- Exit Intent Popup
-- Conversion Widgets
-- Mobile Responsive Design
+View your app in AI Studio: https://ai.studio/apps/1599fdc8-9b33-40d9-a9c7-bec05696eae9
 
-## Live Demo
+## Run Locally
 
-Coming Soon
+**Prerequisites:**  Node.js
 
-## Created By
 
-Transform Digital
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
